@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (if the boilerplate is copied into a kit project with git already set up)
+node_modules/
+npm-debug.log*
+
+# Local-only agent files — never commit personal instructions or settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Environment files
+.env
+.env.*
